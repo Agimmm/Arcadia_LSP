@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arcadia Library</title>
+    <style>
+      
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        
+        :root {
+            --bg-light: #f9f9f9;
+            --text-dark: #333333;
+            --accent-color: #00bcd4; 
+            --border-light: #eeeeee;
+        }
+
+        body { 
+            font-family: 'Poppins', sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-color: var(--bg-light); 
+            color: var(--text-dark); 
+        }
+        header { 
+            background-color: #ffffff;
+            padding: 20px 5%; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            border-bottom: 1px solid var(--border-light);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+        header h1 { 
+            margin: 0; 
+            font-size: 28px; 
+            font-weight: 600;
+            color: var(--accent-color);
+        }
+        .nav-buttons a { 
+            color: var(--text-dark); 
+            text-decoration: none; 
+            padding: 8px 15px; 
+            border-radius: 4px; 
+            margin-left: 10px; 
+            transition: all 0.2s; 
+            font-weight: 400;
+        }
+        .nav-buttons a:last-child {
+            background-color: var(--accent-color);
+            color: white;
+            padding: 8px 20px;
+        }
+        .nav-buttons a:hover {
+            opacity: 0.8;
+        }
+        .hero { 
+            padding: 100px 5%; 
+            text-align: center; 
+            background-color: #70faff; 
+            position: relative; 
+            overflow: hidden; 
+        }
+       
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('background.png'); 
+            background-size: cover;
+            background-position: center;
+            opacity: 0.2; 
+            z-index: 1; 
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        .hero h2 { 
+            font-size: 40px; 
+            margin-bottom: 10px; 
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+        .hero p {
+            color: #666666;
+            font-size: 18px;
+        }
+        .hero-image {
+            position: absolute;
+            bottom: 0;
+            right: 10%;
+            width: 200px;
+            height: auto;
+            z-index: 3; 
+            opacity: 0.9; 
+        }
+        .search-bar { 
+            background-color: white; 
+            padding: 30px; 
+            border-radius: 8px; 
+            max-width: 700px; 
+            margin: -50px auto 40px; 
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); 
+            position: relative; 
+            z-index: 4;
+        }
+        .search-bar input[type="text"] { 
+            width: 75%; 
+            padding: 12px; 
+            border: 1px solid #ccc;
+            border-radius: 4px 0 0 4px; 
+            font-family: inherit;
+        }
+        .search-bar button { 
+            width: 20%; 
+            padding: 12px; 
+            background-color: var(--accent-color); 
+            color: white; 
+            border: none; 
+            border-radius: 0 4px 4px 0; 
+            cursor: pointer;
+            font-family: inherit;
+            font-weight: 600;
+        }
+        .content-section { padding: 40px 5%; text-align: center; color: #999;}
+        .footer { background-color: #333333; color: white; padding: 20px 5%; text-align: center; font-size: 12px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ARCADIA</h1>
+        <div class="nav-buttons">
+            <a href="login.php">Login</a>
+            <a href="pendaftaran_peminjam.html">Daftar</a>
+        
+        </div>
+    </header>
+
+    <div class="hero">
+        <div class="hero-content">
+            <h2>Pesan. Ambil. Selesai.</h2>
+            <p>Akses cepat ke ribuan koleksi buku perpustakaan.</p>
+        </div>
+        <img src="assets/kutubuku.png" alt="Orang membaca buku" class="hero-image">
+    </div>
+
+    <div class="search-bar">
+        <input type="text" placeholder="Cari Judul, Pengarang, atau Kode Buku">
+        <button type="submit">Cari</button>
+    </div>
+
+    <div class="content-section">
+        <p>Proses peminjaman Drive-Thru yang efisien dan minimalis.</p>
+    </div>
+
+    <footer class="footer">
+        &copy; 2025 Arcadia Library.
+    </footer>
+
+</body>
+</html>
